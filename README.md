@@ -1,2 +1,3 @@
 # Dear-Eleanoru
-manga/anime robuste
+When nobody cares, bitter emotions Ignite!
+série (manga)
