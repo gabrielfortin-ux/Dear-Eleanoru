@@ -3,21 +3,21 @@
 ## La page couverture
 When nobody cares, bitter emotions ignite!
 
-série (manga)
+série (manga et anime)
 
 ## L'analyse des besoins (idéation)
 public cible: jeunes adultes de 16-21 ans qui cherchent à explorer un questionnement des normes sociales
 
 Ce qui est important pour ce public: juger si le personnage principal a raison ou non
 
-La concurrence : Death Note et Doki Doki Litterature Club, mon projet est différent de la concurrence car il touche vraiment sur les problèmes personnels
+La concurrence : Death Note et Doki Doki Litterature Club, mon projet est différent de la concurrence car il touche vraiment sur les problèmes personnels et la vangeance
 
 ## Le concept
 Mon projet est une série de manga/anime qui touche sur la vie d'Eleanor
 
 sinopsis:
 
-Eleanor, une fille de 16 ans, se fait intimider par tout le monde incluent Fiones, sa grande soeur. Elle veut tuer tout ceux qui lui ont causé du tort et créer un monde meilleur. Malgré son état mental, Eleanor croit avoir raison dans ses actions puisqu'elle est une victime. La série touche sur le questionnement de la justice et ce qui est concidéré morale. Le plot twist, ce que malgré les meurtres d'Eleanor, il est impossible de nier que ces actions ont eu un effet positif sur le monde​. Le questionnement est le sauivant: est ce que c'est moralement correcte de causer beaucoup de tort si les conséquences positives l'emportent sur les conséquences négatives
+Eleanor, une fille de 16 ans, se fait intimider par tout le monde incluent Fiones, sa grande soeur. La goutte d’eau qui fait déborder le vase est quand Eleanor se fait violer par un gars qui faisait semblant de l'aimer et, encore une fois, tout le monde s'en fiche. Elle veut tuer tout ceux qui lui ont causé du tort et créer un monde meilleur. Malgré son état mental, Eleanor croit avoir raison dans ses actions puisqu'elle est une victime. La série touche sur le questionnement de la justice et ce qui est considéré moral. Le plot twist est que malgré les meurtres d'Eleanor, il est impossible de nier que ces actions ont eu un effet positif sur le monde​. Le questionnement est le suivant: est ce que c'est moralement correcte de causer beaucoup de tort si les conséquences positives l'emportent sur les conséquences négatives?
 
  -Les personnages:
  
