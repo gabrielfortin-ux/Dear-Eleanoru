@@ -13,7 +13,7 @@ Ce qui est important pour ce public: juger si le personnage principal a raison o
 La concurrence : Death Note et Doki Doki Litterature Club, mon projet est différent de la concurrence car il touche vraiment sur les problèmes personnels
 
 ## Le concept
-Mon projet est une série de manga/anime qui touche sur la vie d'Eleanor,
+Mon projet est une série de manga/anime qui touche sur la vie d'Eleanor
 
 sinopsis:
 
@@ -38,3 +38,7 @@ Eleanor, une fille de 16 ans, se fait intimider par tout le monde incluent Fione
 
 ## Les sources et crédits
 << Dear Eleanoru >>, par Gabriel Fortin
+
+
+#La présentation numérique
+<a href="https://cmontmorency365-my.sharepoint.com/:p:/g/personal/2626968_cmontmorency_qc_ca/IQBz4ODLdvXpRorczZdx2noSAXIdBzalHmrCA29kwTlP9UA?e=VFtbMU">
