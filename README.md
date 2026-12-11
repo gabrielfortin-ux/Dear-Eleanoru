@@ -25,6 +25,7 @@ Eleanor, une fille de 16 ans, se fait intimider par tout le monde incluent Fione
  Fiones: la grande soeur d'Éleanor, 
 
 ## La direction artistique (moodboard)
+<img width="1920" height="1080" alt="moodboard 1" src="https://github.com/user-attachments/assets/fcdb8326-ea78-45d9-99ff-efd8786dcce8" />
 
 ## La maquette ou le scénarimage
 <img width="1920" height="1080" alt="10 heartless" src="https://github.com/user-attachments/assets/8fe84664-aa2b-44dc-b81d-21a11f513de2" />
