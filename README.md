@@ -30,9 +30,9 @@ Ce qui est important pour ce public : juger si le personnage principal a raison 
 - **Le concept et l'audience** : comment le ton, la durée et le format conviennent au public : le public aime se questionner
 - **L'intrigue** :
     - La situation de départ : Eleanor se fait déjà intimider depuis son entrée au secondaire
-    - Le déclenchement : elle finie par craquer et s'en prend à sa soeur et arrache son coeur de sa poitrine, son premier meurtre
+    - Le déclenchement : un événement malheure avec un gars qui faisait semblent de l'aimer finie par la faire craquer et à s'en prend à sa soeur et lui arrache son coeur de la poitrine, son premier meurtre
     - Le revirement (plot twist) : malgré les meurtres d'Eleanor, il est impossible de nier que ces actions ont eu un effet positif sur le monde
-    - La fin : Eleanor se fait attraper par le police et elle est éxécutée
+    - La fin : Eleanor se fait attraper par la police et elle est éxécutée
 - **Le personnage principal** : Eleanor
     - Description (physique et psychologique) : fille de 16 ans, sur le bord de craquer
     - Son désir (ce qu'il veut) : tuer ceux qui lui on causé du tort
