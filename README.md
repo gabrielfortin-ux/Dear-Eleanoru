@@ -33,19 +33,17 @@ Eleanor, une fille de 16 ans, se fait intimider par tout le monde incluent Fione
 ##  Le plan de développement : les quatre phases
 
 ### Préproduction
-Cahier des charges et récits utilisateurs
-Arborescence et maquettes (wireframes)
-Choix des technologies et planification des sprints
+- voice actors japonais avec un budget de $100K/episode
 ### Production
-Design de l'interface (UI)
-Programmation (front-end et back-end)
-Tests au fil du développement
+- pas de tournage
+- animation
+- juste des voice actors
 ### Postproduction
-Tests utilisateurs et correction des bogues
-Optimisation (performance, accessibilité)
-Mise en ligne ou publication sur les magasins d'applications
+- compositeurs japonais
 ### Opération
-
+- crunchyroll, funnymation
+- faire des annonces sur crunchyroll
+- tout les droits reviennent à l'auteur du manga
 
 ## Le plan de financement
 
