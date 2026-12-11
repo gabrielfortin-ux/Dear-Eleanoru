@@ -1,3 +1,4 @@
+
 # Dear Eleanoru
 ## La page couverture
 When nobody cares, bitter emotions ignite!
@@ -26,6 +27,7 @@ Eleanor, une fille de 16 ans, se fait intimider par tout le monde incluent Fione
 ## La direction artistique (moodboard)
 
 ## La maquette ou le scénarimage
+<img width="1920" height="1080" alt="10 heartless" src="https://github.com/user-attachments/assets/8fe84664-aa2b-44dc-b81d-21a11f513de2" />
 
 ##  Le plan de développement : les quatre phases
 
