@@ -28,7 +28,7 @@ Eleanor, une fille de 16 ans, se fait intimider par tout le monde incluent Fione
 
 
 ## La maquette ou le scénarimage
-<img width="1920" height="1080" alt="10 heartless" src="https://github.com/user-attachments/assets/8fe84664-aa2b-44dc-b81d-21a11f513de2" />
+
 
 ##  Le plan de développement : les quatre phases
 
@@ -92,7 +92,7 @@ Ce qui est important pour ce public : juger si le personnage principal a raison 
 ## 2. Le concept
 
 - Une phrase (logline : un personnage, un objectif, un obstacle) : créer un monde meilleur
-- Format (long métrage, série de ... épisodes de ... minutes, capsules) : série de 24 épisodes
+- Format (long métrage, série de ... épisodes de ... minutes, capsules) : série de 12 épisodes
 - Ton (léger, sérieux, humoristique) et but (divertir, informer, émouvoir, convaincre) : ton sérieux et but de choquer
 
 ### Les éléments importants appliqués au projet
@@ -102,16 +102,16 @@ Ce qui est important pour ce public : juger si le personnage principal a raison 
 - **Le concept et l'audience** : comment le ton, la durée et le format conviennent au public : ...
 - **L'intrigue** :
     - La situation de départ : Eleanor se fait déjà intimider depuis son entrée au secondaire
-    - Le déclenchement : ...
-    - Le revirement (plot twist) : ...
-    - La fin : ...
+    - Le déclenchement : elle s'en prend à sa soeur et arrache son coeur de sa poitrine, son premier meurtre
+    - Le revirement (plot twist) : malgré les meurtres d'Eleanor, il est impossible de nier que ces actions ont eu un effet positif sur le monde
+    - La fin : Eleanor se fait attraper par le police et elle est éxécutée
 - **Le personnage principal** : Eleanor
     - Description (physique et psychologique) : fille de 16 ans, sur le bord de craquer
     - Son désir (ce qu'il veut) : tuer ceux qui lui on causé du tort
     - Son besoin (ce qu'il lui faut) : se faire respecter
     - Son évolution : elle croit avoir raison dans ses actions puisqu'elle est une victime
-- **L'univers** : où et quand, et un élément de folklore mis en scène plutôt qu'expliqué : ...
-- **La direction cinématographique** : cadrage, éclairage, rythme du montage, son : ...
+- **L'univers** : où et quand, et un élément de folklore mis en scène plutôt qu'expliqué : 2011, au Japon
+- **La direction cinématographique** : cadrage, éclairage, rythme du montage, son : aucun
 
 ### En quoi le concept répond aux attentes du public
 
@@ -133,7 +133,7 @@ Insérez l'image ici: <img width="1920" height="1080" alt="moodboard 1" src="htt
 
 Insérez l'image ici
 
-- Scène 1 : ... (cadrage, éclairage, son)
+- Scène 1 : <img width="1920" height="1080" alt="10 heartless" src="https://github.com/user-attachments/assets/8fe84664-aa2b-44dc-b81d-21a11f513de2" />
 - Scène 2 : ...
 - Scène 3 : ...
 
