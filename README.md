@@ -188,12 +188,12 @@ Insérez l'image ici
 
 ## 7. La conclusion
 
-- Ce qui rend le projet innovant : ...
-- Ce qui le distingue de la concurrence : ...
-- Pourquoi il pourrait attirer des contributeurs : ...
+- Ce qui rend le projet innovant : ce projet est innovant car il mélange l'horreur psycologique, les filles cute d'anime, et la justice morale
+- Ce qui le distingue de la concurrence : c'est une fille à la place d'un gars, et elle a entièrement raison de vouloir se venger viollament, et même en quelque sorte raison de tuer pour diffuser une bonne influence pour d'autres victimes d'harcèllement
+- Pourquoi il pourrait attirer des contributeurs : Il existe un grand public d’investisseurs à la recherche d’opportunités d’investir dans les animes.
 
 ## 8. Sources et crédits
 
 - « Titre de l'image », par ..., [Source](lien), [Licence](lien)
 - « Titre de la musique », par ..., [Source](lien), [Licence](lien)
-- Contenu généré par IA : outil et version, requête utilisée : ...
+- Contenu généré par IA : outil et version, requête utilisée : aucun
