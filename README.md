@@ -38,7 +38,9 @@ Eleanor, une fille de 16 ans, se fait intimider par tout le monde incluent Fione
 
 ## Les sources et crédits
 << Dear Eleanoru >>, par Gabriel Fortin
+
 rien de fait par IA
+
 https://github.com/gabrielfortin-ux/Dear-Eleanoru/edit/main/README.md
 
 
