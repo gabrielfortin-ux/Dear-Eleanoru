@@ -121,11 +121,11 @@ le public veut voir ce qui arrive quand une victime en a finalement eu assez
 
 Insérez l'image ici: <img width="1920" height="1080" alt="moodboard 1" src="https://github.com/user-attachments/assets/fcdb8326-ea78-45d9-99ff-efd8786dcce8" />
 
-- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : ...
-    - Quel est le lien avec le projet? ...
-- Typographies (au moins 2 graisses, pour le titre et le générique) : ...
-    - Quel est le lien avec le projet? ...
-- Ambiance sonore et musique : ...
+- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : jeux de persona
+    - Quel est le lien avec le projet? aucun lien, c'est un style que j'aime
+- Typographies (au moins 2 graisses, pour le titre et le générique) : typographie manga
+    - Quel est le lien avec le projet? donner le sentiment du manga authentique
+- Ambiance sonore et musique : anime style
 
 ## 4. Le scénarimage
 
@@ -165,15 +165,15 @@ Insérez l'image ici
 
 ### Opération
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable (ou mesure de succès) : ...
+- Tâche : diffuser sur crunchyroll, funnymation
+- Tâche : faire des annonces sur crunchyroll
+- Tâche : grader tout les droits à l'auteur du manga
+- Intervenants : CEO de crunchyroll
+- Livrable (ou mesure de succès) : payer
 
 ### Les risques
 
-- Risque 1 : ... (solution : ...)
+- Risque 1 : que cette série n'accroche pas avec l'audiance car le thème est niché pour un anime aussi court (solution : edits instagram)
 - Risque 2 : ... (solution : ...)
 
 ## 6. Le plan de financement
