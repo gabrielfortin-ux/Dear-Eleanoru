@@ -134,8 +134,8 @@ Insérez l'image ici: <img width="1920" height="1080" alt="moodboard 1" src="htt
 Insérez l'image ici
 
 - Scène 1 : <img width="1920" height="1080" alt="10 heartless" src="https://github.com/user-attachments/assets/8fe84664-aa2b-44dc-b81d-21a11f513de2" />
-- Scène 2 : ...
-- Scène 3 : ...
+- Scène 2 : <img width="1366" height="768" alt="02 Eleanoru" src="https://github.com/user-attachments/assets/46bab93a-ec48-4bc3-87af-3953e316316d" />
+- Scène 3 : <img width="1920" height="1080" alt="rivals" src="https://github.com/user-attachments/assets/288e9d83-f3d0-4098-b9b1-9e75d4cc76db" />
 
 ## 5. Le plan de développement
 
