@@ -17,7 +17,7 @@ Mon projet est une série de manga/anime qui touche sur la vie d'Eleanor
 
 sinopsis:
 
-Eleanor, une fille de 16 ans, se fait intimider par tout le monde incluent Fiones, sa grande soeur. La goutte d’eau qui fait déborder le vase est quand Eleanor se fait violer par un gars qui faisait semblant de l'aimer et, encore une fois, tout le monde s'en fiche. Elle veut tuer tout ceux qui lui ont causé du tort et créer un monde meilleur. Malgré son état mental, Eleanor croit avoir raison dans ses actions puisqu'elle est une victime. La série touche sur le questionnement de la justice et ce qui est considéré moral. Le plot twist est que malgré les meurtres d'Eleanor, il est impossible de nier que ces actions ont eu un effet positif sur le monde​. Le questionnement est le suivant: est ce que c'est moralement correcte de causer beaucoup de tort si les conséquences positives l'emportent sur les conséquences négatives?
+Eleanor, une fille de 16 ans, se fait intimider par tout le monde incluent Fiones, sa grande soeur. La goutte d’eau qui fait déborder le vase est quand Eleanor se fait battre et torturer psycologiquement par sa grande soeur et, encore une fois, tout le monde s'en fiche. Elle veut tuer tout ceux qui lui ont causé du tort et créer un monde meilleur. Malgré son état mental, Eleanor croit avoir raison dans ses actions puisqu'elle est une victime. La série touche sur le questionnement de la justice et ce qui est considéré moral. Le plot twist est que malgré les meurtres d'Eleanor, il est impossible de nier que ces actions ont eu un effet positif sur le monde​. Le questionnement est le suivant: est ce que c'est moralement correcte de causer beaucoup de tort si les conséquences positives l'emportent sur les conséquences négatives?
 
  -Les personnages:
  
@@ -25,7 +25,7 @@ Eleanor, une fille de 16 ans, se fait intimider par tout le monde incluent Fione
  Fiones: la grande soeur d'Éleanor, 
 
 ## La direction artistique (moodboard)
-<img width="1920" height="1080" alt="moodboard 1" src="https://github.com/user-attachments/assets/fcdb8326-ea78-45d9-99ff-efd8786dcce8" />
+
 
 ## La maquette ou le scénarimage
 <img width="1920" height="1080" alt="10 heartless" src="https://github.com/user-attachments/assets/8fe84664-aa2b-44dc-b81d-21a11f513de2" />
@@ -62,3 +62,138 @@ https://github.com/gabrielfortin-ux/Dear-Eleanoru/edit/main/README.md
 
 # La présentation numérique
 <a href="https://cmontmorency365-my.sharepoint.com/:p:/g/personal/2626968_cmontmorency_qc_ca/IQBz4ODLdvXpRorczZdx2noSAXIdBzalHmrCA29kwTlP9UA?e=VFtbMU">https://cmontmorency365-my.sharepoint.com/:p:/g/personal/2626968_cmontmorency_qc_ca/IQBz4ODLdvXpRorczZdx2noSAXIdBzalHmrCA29kwTlP9UA?e=VFtbMU</href>
+
+
+
+
+
+
+
+
+# Dear Eleanoru
+
+Phrase choc : Quand personne ne se soucie de rien, des émotions amères surgissent !
+
+- Type de projet : film ou série (prise de vue réelle ou animation)
+- Auteur : Gabriel Fortin
+
+## 1. L'analyse des besoins
+
+### Le public cible
+
+Nommer le public cible (ex. : les adolescents de 13 à 17 ans qui regardent des vidéos courtes sur leur téléphone) : jeunes adultes de 16-21 ans qui cherchent à explorer un questionnement des normes sociales
+
+Ce qui est important pour ce public : juger si le personnage principal a raison ou non+
+
+### La concurrence
+
+| Death note | très populaire et établis comme un des meilleurs anime de crime | gros manques de cohérence parfois irréalistes | mon projet touche vraiment sur les problèmes personnels et la vangeance |
+
+## 2. Le concept
+
+- Une phrase (logline : un personnage, un objectif, un obstacle) : créer un monde meilleur
+- Format (long métrage, série de ... épisodes de ... minutes, capsules) : série de 24 épisodes
+- Ton (léger, sérieux, humoristique) et but (divertir, informer, émouvoir, convaincre) : ton sérieux et but de choquer
+
+### Les éléments importants appliqués au projet
+
+
+
+- **Le concept et l'audience** : comment le ton, la durée et le format conviennent au public : ...
+- **L'intrigue** :
+    - La situation de départ : Eleanor se fait déjà intimider depuis son entrée au secondaire
+    - Le déclenchement : ...
+    - Le revirement (plot twist) : ...
+    - La fin : ...
+- **Le personnage principal** : Eleanor
+    - Description (physique et psychologique) : fille de 16 ans, sur le bord de craquer
+    - Son désir (ce qu'il veut) : tuer ceux qui lui on causé du tort
+    - Son besoin (ce qu'il lui faut) : se faire respecter
+    - Son évolution : elle croit avoir raison dans ses actions puisqu'elle est une victime
+- **L'univers** : où et quand, et un élément de folklore mis en scène plutôt qu'expliqué : ...
+- **La direction cinématographique** : cadrage, éclairage, rythme du montage, son : ...
+
+### En quoi le concept répond aux attentes du public
+
+le public veut voir ce qui arrive quand une victime en a finalement eu assez
+
+## 3. La direction artistique (moodboard)
+
+Insérez l'image ici: <img width="1920" height="1080" alt="moodboard 1" src="https://github.com/user-attachments/assets/fcdb8326-ea78-45d9-99ff-efd8786dcce8" />
+
+- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : ...
+    - Quel est le lien avec le projet? ...
+- Typographies (au moins 2 graisses, pour le titre et le générique) : ...
+    - Quel est le lien avec le projet? ...
+- Ambiance sonore et musique : ...
+
+## 4. Le scénarimage
+
+<!-- Les scènes clés -->
+
+Insérez l'image ici
+
+- Scène 1 : ... (cadrage, éclairage, son)
+- Scène 2 : ...
+- Scène 3 : ...
+
+## 5. Le plan de développement
+
+### Préproduction
+
+- Tâche : ...
+- Tâche : ...
+- Tâche : ...
+- Intervenants : ...
+- Livrable de fin de phase : ...
+
+### Production
+
+- Tâche : ...
+- Tâche : ...
+- Tâche : ...
+- Intervenants : ...
+- Livrable de fin de phase : ...
+
+### Postproduction
+
+- Tâche : ...
+- Tâche : ...
+- Tâche : ...
+- Intervenants : ...
+- Livrable de fin de phase : ...
+
+### Opération
+
+- Tâche : ...
+- Tâche : ...
+- Tâche : ...
+- Intervenants : ...
+- Livrable (ou mesure de succès) : ...
+
+### Les risques
+
+- Risque 1 : ... (solution : ...)
+- Risque 2 : ... (solution : ...)
+
+## 6. Le plan de financement
+
+| Palier | Récompense |
+|---|---|
+| 1 | ... |
+| 2 | ... |
+| 3 | ... |
+
+- Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
+
+## 7. La conclusion
+
+- Ce qui rend le projet innovant : ...
+- Ce qui le distingue de la concurrence : ...
+- Pourquoi il pourrait attirer des contributeurs : ...
+
+## 8. Sources et crédits
+
+- « Titre de l'image », par ..., [Source](lien), [Licence](lien)
+- « Titre de la musique », par ..., [Source](lien), [Licence](lien)
+- Contenu généré par IA : outil et version, requête utilisée : ...
