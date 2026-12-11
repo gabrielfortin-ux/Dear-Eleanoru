@@ -45,8 +45,6 @@ Eleanor, une fille de 16 ans, se fait intimider par tout le monde incluent Fione
 - faire des annonces sur crunchyroll
 - tout les droits reviennent à l'auteur du manga
 
-## Le plan de financement
-
 ## La conclusion
 ce projet est innovant car il mélange l'horreur psycologique, les filles cutes d'anime, et la justice morale
 
