@@ -17,7 +17,7 @@ Mon projet est une série de manga/anime qui touche sur la vie d'Eleanor
 
 sinopsis:
 
-Eleanor, une fille de 16 ans, se fait intimider par tout le monde incluent Fiones, sa grande soeur. Elle veut tuer tout ceux qui lui ont causé du tort et créer un monde meilleur. Malgré son état mental, Eleanor croit avoir raison dans ses actions puisqu'elle est une victime. La série touche sur le questionnement de la justice.​
+Eleanor, une fille de 16 ans, se fait intimider par tout le monde incluent Fiones, sa grande soeur. Elle veut tuer tout ceux qui lui ont causé du tort et créer un monde meilleur. Malgré son état mental, Eleanor croit avoir raison dans ses actions puisqu'elle est une victime. La série touche sur le questionnement de la justice et ce qui est concidéré morale. Le plot twist, ce que malgré les meurtres d'Eleanor, il est impossible de nier que ces actions ont eu un effet positif sur le monde​. Le questionnement est le sauivant: est ce que c'est moralement correcte de causer beaucoup de tort si les conséquences positives l'emportent sur les conséquences négatives
 
  -Les personnages:
  
@@ -35,6 +35,11 @@ Eleanor, une fille de 16 ans, se fait intimider par tout le monde incluent Fione
 ## Le plan de financement
 
 ## La conclusion
+ce projet est innovant car il mélange l'horreur psycologique, les filles cutes d'anime, et la justice morale
+
+c'est une fille à la place d'un gars, et elle a entièrement raison de vouloir se venger violament, et même en quelque sorte raison de tuer pour diffuser une bonne influence
+
+Il existe un grand public d’investisseurs à la recherche d’opportunités d’investir dans les animes.
 
 ## Les sources et crédits
 << Dear Eleanoru >>, par Gabriel Fortin
