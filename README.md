@@ -32,12 +32,27 @@ Eleanor, une fille de 16 ans, se fait intimider par tout le monde incluent Fione
 
 ##  Le plan de développement : les quatre phases
 
+### Préproduction
+Cahier des charges et récits utilisateurs
+Arborescence et maquettes (wireframes)
+Choix des technologies et planification des sprints
+### Production
+Design de l'interface (UI)
+Programmation (front-end et back-end)
+Tests au fil du développement
+### Postproduction
+Tests utilisateurs et correction des bogues
+Optimisation (performance, accessibilité)
+Mise en ligne ou publication sur les magasins d'applications
+### Opération
+
+
 ## Le plan de financement
 
 ## La conclusion
 ce projet est innovant car il mélange l'horreur psycologique, les filles cutes d'anime, et la justice morale
 
-c'est une fille à la place d'un gars, et elle a entièrement raison de vouloir se venger violament, et même en quelque sorte raison de tuer pour diffuser une bonne influence
+c'est une fille à la place d'un gars, et elle a entièrement raison de vouloir se venger viollament, et même en quelque sorte raison de tuer pour diffuser une bonne influence pour d'autres victimes d'harcèllement
 
 Il existe un grand public d’investisseurs à la recherche d’opportunités d’investir dans les animes.
 
