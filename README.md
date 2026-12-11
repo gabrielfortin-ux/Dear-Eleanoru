@@ -11,7 +11,7 @@ Phrase choc : Quand personne ne se soucie de rien, des émotions amères surgiss
 
 Nommer le public cible (ex. : les adolescents de 13 à 17 ans qui regardent des vidéos courtes sur leur téléphone) : jeunes adultes de 16-21 ans qui cherchent à explorer un questionnement des normes sociales
 
-Ce qui est important pour ce public : juger si le personnage principal a raison ou non+
+Ce qui est important pour ce public : juger si le personnage principal a raison ou non
 
 ### La concurrence
 
