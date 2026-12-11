@@ -5,16 +5,23 @@ When nobody cares, bitter emotions ignite!
 série (manga)
 
 ## L'analyse des besoins (idéation)
-public cible: jeunes adultes de 16-21 ans qui aiment les filles psycopathes
+public cible: jeunes adultes de 16-21 ans qui cherchent à explorer un questionnement des normes sociales
 
-Ce qui est important pour ce public: regarder le récit d'une mineure
+Ce qui est important pour ce public: juger si le personnage principal a raison ou non
 
-La concurrence : Death Note et Doki Doki Litterature Club, mon projet est différent de la concurrence car il touche sur les problèmes mentaux
+La concurrence : Death Note et Doki Doki Litterature Club, mon projet est différent de la concurrence car il touche vraiment sur les problèmes personnels
 
 ## Le concept
-Mon projet est une série de manga/anime qui touche sur la vie d'Eleanor, un fille de 16 ans qui se fait intimider par tout le monde et qui vire folle et psychopathique (elle n'a pas d'argent pour payer un thérapeute), son problème mental la pousse à tuer plus de monde qui l'a intimidée. Elle doit se débarrasser des dépouilles de ses victimes, planifier ses alibis contre les enquêtes policières, nier les accusations, et continuer sa série de meurtre.
+Mon projet est une série de manga/anime qui touche sur la vie d'Eleanor,
 
- -Les personnages: Eleanor, elle veux se faire entendre, elle a besoin de thérapie
+sinopsis:
+
+Eleanor, une fille de 16 ans, se fait intimider par tout le monde incluent Fiones, sa grande soeur. Elle veut tuer tout ceux qui lui ont causé du tort et créer un monde meilleur. Malgré son état mental, Eleanor croit avoir raison dans ses actions puisqu'elle est une victime. La série touche sur le questionnement de la justice.​
+
+ -Les personnages:
+ 
+ Eleanor: personnage principal, elle veux se faire entendre et construire un monde meilleur
+ Fiones: la grande soeur d'Éleanor, 
 
 ## La direction artistique (moodboard)
 
