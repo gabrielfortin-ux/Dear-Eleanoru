@@ -100,7 +100,7 @@ Insérez l'image ici
 ### Les risques
 
 - Risque 1 : que cette série n'accroche pas avec l'audiance car le thème est niché pour un anime aussi court (solution : edits instagram)
-- Risque 2 : ... (solution : ...)
+- Risque 2 : que le manga n'ai pas l'effet désiré sur le lecteur (solution : bien penser à son concept)
 
 ## 6. Le plan de financement
 
@@ -120,7 +120,7 @@ Insérez l'image ici
 
 ## 8. Sources et crédits
 
-- « Titre de l'image », par ..., [Source](lien), [Licence](lien)
-- « Titre de la musique », par ..., [Source](lien), [Licence](lien)
+- « Titre de l'image », par Gabriel Fortin, [Source](lien), [Licence](lien)
+- « Titre de la musique », par Ado, [Source](lien), [Licence](lien)
 - Contenu généré par IA : outil et version, requête utilisée : aucun
 - <a href="https://cmontmorency365-my.sharepoint.com/:p:/g/personal/2626968_cmontmorency_qc_ca/IQBz4ODLdvXpRorczZdx2noSAXIdBzalHmrCA29kwTlP9UA?e=VFtbMU">https://cmontmorency365-my.sharepoint.com/:p:/g/personal/2626968_cmontmorency_qc_ca/IQBz4ODLdvXpRorczZdx2noSAXIdBzalHmrCA29kwTlP9UA?e=VFtbMU</href>
