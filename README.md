@@ -72,21 +72,21 @@ Insérez l'image ici
 - Tâche : engager des voice actors japonais
 - Tâche : recréer les évenements du manga
 - Tâche : engager les animateurs
-- Intervenants : ...
+- Intervenants : Toei animation
 - Livrable de fin de phase : monter une équipe de production
 
 ### Production
 
 - Tâche : animer les épisodes
 - Tâche : enregistrer les voice actors
-- Intervenants : ...
+- Intervenants : Toei animation
 - Livrable de fin de phase : avoir la base d'un premier episode
 
 ### Postproduction
 
 - Tâche : faire un montage de son
 - Tâche : faire un générique (avec Ado spécifiquement)
-- Intervenants : ...
+- Intervenants : Toei animation
 - Livrable de fin de phase : avoir un épisode fini
 
 ### Opération
@@ -106,9 +106,9 @@ Insérez l'image ici
 
 | Palier | Récompense |
 |---|---|
-| 1 | ... |
-| 2 | ... |
-| 3 | ... |
+| 1 | grader juste le manga |
+| 2 | vendre le concept a Toei Animation et faire réaliser en anime |
+| 3 | prendre des contrats avec Funko Pop |
 
 - Promotion de la campagne (1 stratégie) : instagran (pourquoi elle rejoint le public cible : le monde vont scroller sur cette platforme)
 
