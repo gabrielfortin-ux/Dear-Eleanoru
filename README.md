@@ -46,7 +46,7 @@ Eleanor, une fille de 16 ans, se fait intimider par tout le monde incluent Fione
 - tout les droits reviennent à l'auteur du manga
 
 ## La conclusion
-ce projet est innovant car il mélange l'horreur psycologique, les filles cutes d'anime, et la justice morale
+ce projet est innovant car il mélange l'horreur psycologique, les filles cute d'anime, et la justice morale
 
 c'est une fille à la place d'un gars, et elle a entièrement raison de vouloir se venger viollament, et même en quelque sorte raison de tuer pour diffuser une bonne influence pour d'autres victimes d'harcèllement
 
