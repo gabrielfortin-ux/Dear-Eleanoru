@@ -27,7 +27,7 @@ Ce qui est important pour ce public : juger si le personnage principal a raison 
 
 
 
-- **Le concept et l'audience** : comment le ton, la durée et le format conviennent au public : ...
+- **Le concept et l'audience** : comment le ton, la durée et le format conviennent au public : le public aime se questionner
 - **L'intrigue** :
     - La situation de départ : Eleanor se fait déjà intimider depuis son entrée au secondaire
     - Le déclenchement : elle s'en prend à sa soeur et arrache son coeur de sa poitrine, son premier meurtre
@@ -110,7 +110,7 @@ Insérez l'image ici
 | 2 | ... |
 | 3 | ... |
 
-- Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
+- Promotion de la campagne (1 stratégie) : instagran (pourquoi elle rejoint le public cible : le monde vont scroller sur cette platforme)
 
 ## 7. La conclusion
 
